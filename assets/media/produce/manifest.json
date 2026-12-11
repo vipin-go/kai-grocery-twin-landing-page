@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "generator": "built-in image_gen",
+  "backendVersion": "not reported",
+  "assets": [
+    {
+      "id": "pip",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-59391164-b5fd-4b15-8b4f-4ac2af68695e.png",
+      "file": "pip.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 49338,
+      "sha256": "76e5c7be745627f8a0b5698912cd09f8f39b865732915ec23c992c8ebeb8226c"
+    },
+    {
+      "id": "peach",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-996154e1-5b89-4b21-a79f-9da1e9eae06f.png",
+      "file": "peach.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 76062,
+      "sha256": "bb4ddcffe720740707b74f3e8918e46b946d79cc8535e1bbb5cd48f0a0e1f60e"
+    },
+    {
+      "id": "plum",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-91e899f8-2354-4e53-a169-447d0527d53d.png",
+      "file": "plum.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 81120,
+      "sha256": "413ecf089ea21579ebe53871d833aa47d6dc5e26c81b4e6f7eb2c68e0dff69b7"
+    },
+    {
+      "id": "zest",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-709f9551-ec8b-4c44-ae75-4742fb0e344e.png",
+      "file": "zest.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 69918,
+      "sha256": "be01a0b89a9c803dd62476b7bd79272aff062f088a2ea519b286d180c67d7ce9"
+    },
+    {
+      "id": "berry",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-ca505e01-8060-4260-87f4-cdc0a7040915.png",
+      "file": "berry.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 79438,
+      "sha256": "fd100c0937a8568173869554fb6f3c05592ab343f45e263be2dcbf39397f31ff"
+    },
+    {
+      "id": "bean",
+      "source": "/Users/vipin/.codex/generated_images/01a1a91e-1c60-73d1-bdbb-6544319cad93/exec-2babcf36-dc9b-4cb7-8364-a7d76f5b9301.png",
+      "file": "bean.webp",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 44346,
+      "sha256": "97eee699ec330822f823b8bd4ddba173fe0aa02360b952619ac893d7a4d28afb"
+    }
+  ]
+}

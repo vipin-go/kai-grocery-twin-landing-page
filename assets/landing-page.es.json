@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "es",
   "regionKey": null,
-  "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+  "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
   "landingPage": {
     "design": {
       "variant": "grocery-twin",
@@ -751,13 +751,13 @@
         },
         "copy": {
           "brand.ariaLabel": "KAI Retail: Inventario y Pedidos a Proveedores",
-          "brand.edition": "Venta minorista",
+          "brand.edition": "Minorista",
           "brand.subtitle": "Inventario y Pedidos a Proveedores",
           "nav.editionsAria": "Ediciones KAI",
           "nav.home": "Inicio",
-          "nav.retail": "Venta minorista",
+          "nav.retail": "Minorista",
           "nav.sectionsAria": "Secciones de Retail",
-          "nav.howItWorks": "Cómo funciona?",
+          "nav.howItWorks": "Cómo funciona",
           "nav.pilot": "Piloto de 4 semanas",
           "nav.scope": "Alcance",
           "nav.requestPilot": "Solicitar piloto",
@@ -924,6 +924,217 @@
           "stage.captureMode.invoice": "factura",
           "stage.captureMode.list": "lista"
         }
+      },
+      "retailCrew": {
+        "platform": {
+          "kicker": "Equipo de tienda",
+          "heading": "Especialistas. Mejores decisiones de stock.",
+          "body": "Cuatro ayudantes de frutas y verduras: inventario, fotos y entregas de proveedores. Sin datos del hogar. El personal aprueba cambios y pedidos.",
+          "narrative": [
+            "La tienda empieza por",
+            " revisar el stock,",
+            " un borrador de proveedor,",
+            " revisar medios de producto y",
+            " entender las señales. Tú decides."
+          ],
+          "items": [
+            {
+              "image": "/assets/studio-agents/produce/pip.webp",
+              "alt": "Pip · Pruebas de stock",
+              "title": "Pip · Pruebas de stock",
+              "body": "Compara fotos con cantidades opcionales de Zoho Inventory/Odoo/Square. El personal confirma las cantidades dudosas antes de cambiar existencias.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 457,
+                    "y": 721.5,
+                    "rx": 63,
+                    "ry": 80.5
+                  },
+                  {
+                    "x": 782,
+                    "y": 721.5,
+                    "rx": 62,
+                    "ry": 80.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/zest.webp",
+              "alt": "Zest · Proveedores",
+              "title": "Zest · Proveedores",
+              "body": "Prepara pedidos para proveedores con Gmail/Zoho Inventory/Odoo opcionales. Una persona identificada aprueba proveedor, artículos y precio antes de enviar o pedir.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 475.5,
+                    "y": 678.5,
+                    "rx": 59.5,
+                    "ry": 80.5
+                  },
+                  {
+                    "x": 771,
+                    "y": 680.5,
+                    "rx": 59,
+                    "ry": 79.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/berry.webp",
+              "alt": "Berry · Contenido",
+              "title": "Berry · Contenido",
+              "body": "Usa datos aprobados de Shopify para proponer contenido de producto. Una persona revisa el resumen, las imágenes y las afirmaciones antes de publicar. No lanza anuncios automáticamente.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 480.5,
+                    "y": 666.5,
+                    "rx": 65.5,
+                    "ry": 88.5
+                  },
+                  {
+                    "x": 771,
+                    "y": 666.5,
+                    "rx": 66,
+                    "ry": 88.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/bean.webp",
+              "alt": "Bean · Datos",
+              "title": "Bean · Datos",
+              "body": "Compara señales opcionales de Power BI/RELEX/Shopify con las cantidades. Muestra supuestos y datos desconocidos. No garantiza existencias ni precios de proveedores.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 486,
+                    "y": 709,
+                    "rx": 48,
+                    "ry": 66
+                  },
+                  {
+                    "x": 765.5,
+                    "y": 709.5,
+                    "rx": 48.5,
+                    "ry": 65.5
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "howItWorks": {
+          "kicker": "Proceso del equipo",
+          "heading": "Pruebas, propuesta y tu decisión.",
+          "agentsLabel": "Los especialistas",
+          "applicationsLabel": "Conectores opcionales",
+          "teamPlacement": "steps",
+          "steps": [
+            {
+              "title": "Confirma las pruebas.",
+              "body": "El personal revisa fotos, cantidades y registros de tienda elegidos. Muestra supuestos. Revisa antes de cambiar existencias.",
+              "icon": "search",
+              "agents": [
+                {
+                  "name": "Pip",
+                  "image": "/assets/studio-agents/produce/pip.webp",
+                  "task": "Compara fotos con cantidades opcionales de Zoho Inventory/Odoo/Square. El personal confirma las cantidades dudosas antes de cambiar existencias.",
+                  "apps": [
+                    {
+                      "name": "Zoho Inventory",
+                      "image": "/assets/connector-apps/zoho_inventory.svg"
+                    },
+                    {
+                      "name": "Odoo",
+                      "image": "/assets/connector-apps/odoo.svg"
+                    },
+                    {
+                      "name": "Square",
+                      "image": "/assets/domain-integrations/square.svg"
+                    }
+                  ]
+                },
+                {
+                  "name": "Bean",
+                  "image": "/assets/studio-agents/produce/bean.webp",
+                  "task": "Compara señales opcionales de Power BI/RELEX/Shopify con las cantidades. Muestra supuestos y datos desconocidos. No garantiza existencias ni precios de proveedores.",
+                  "apps": [
+                    {
+                      "name": "Power BI",
+                      "image": "/assets/connector-apps/microsoft_power_bi.svg"
+                    },
+                    {
+                      "name": "RELEX",
+                      "image": "/assets/connector-apps/relex-solutions.png"
+                    },
+                    {
+                      "name": "Shopify",
+                      "image": "/assets/domain-integrations/shopify.svg"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prepara la propuesta.",
+              "body": "Revisa el resumen del producto y el contenido propuesto. Los datos aprobados no autorizan publicar anuncios.",
+              "icon": "chat",
+              "agents": [
+                {
+                  "name": "Berry",
+                  "image": "/assets/studio-agents/produce/berry.webp",
+                  "task": "Usa datos aprobados de Shopify para proponer contenido de producto. Una persona revisa el resumen, las imágenes y las afirmaciones antes de publicar. No lanza anuncios automáticamente.",
+                  "apps": [
+                    {
+                      "name": "Shopify",
+                      "image": "/assets/domain-integrations/shopify.svg"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Aprueba el traspaso.",
+              "body": "Una persona identificada aprueba proveedor, artículos y precio antes de cualquier pedido o mensaje.",
+              "icon": "shield-check",
+              "agents": [
+                {
+                  "name": "Zest",
+                  "image": "/assets/studio-agents/produce/zest.webp",
+                  "task": "Prepara pedidos para proveedores con Gmail/Zoho Inventory/Odoo opcionales. Una persona identificada aprueba proveedor, artículos y precio antes de enviar o pedir.",
+                  "apps": [
+                    {
+                      "name": "Gmail",
+                      "image": "/assets/domain-integrations/gmail.svg"
+                    },
+                    {
+                      "name": "Zoho Inventory",
+                      "image": "/assets/connector-apps/zoho_inventory.svg"
+                    },
+                    {
+                      "name": "Odoo",
+                      "image": "/assets/connector-apps/odoo.svg"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "ctaLabel": "Revisar piloto tienda"
       }
     },
     "roiCalculator": {
@@ -1222,6 +1433,242 @@
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "Equipo de cocina",
+      "heading": "Pequeños ayudantes. Semana más surtida.",
+      "body": "Cinco expertos en frescos recuerdan, planifican y preparan. Herramientas opcionales con tu cuenta. Una insignia no da acceso ni permiso de compra.",
+      "narrative": [
+        "En casa, todo empieza por",
+        " recordar la despensa,",
+        " entender sus metas,",
+        " planifica la semana,",
+        " revisar qué reponer y",
+        " hacer tuya una receta. Tú decides el siguiente paso."
+      ],
+      "items": [
+        {
+          "image": "/assets/studio-agents/produce/pip.webp",
+          "alt": "Pip · Despensa",
+          "title": "Pip · Despensa",
+          "body": "Confirma las cantidades en fotos de la despensa con Google Sheets o Notion opcionales. Señala dudas; no inventes existencias.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 457,
+                "y": 721.5,
+                "rx": 63,
+                "ry": 80.5
+              },
+              {
+                "x": 782,
+                "y": 721.5,
+                "rx": 62,
+                "ry": 80.5
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/peach.webp",
+          "alt": "Peach · Metas del hogar",
+          "title": "Peach · Metas del hogar",
+          "body": "Conserva preferencias confirmadas. Apple Health/Health Connect opcionales requieren consentimiento. Las estimaciones nutricionales no son consejo médico.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 468.5,
+                "y": 657,
+                "rx": 57.5,
+                "ry": 76
+              },
+              {
+                "x": 778.5,
+                "y": 655,
+                "rx": 57.5,
+                "ry": 76
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/plum.webp",
+          "alt": "Plum · Plan semanal",
+          "title": "Plum · Plan semanal",
+          "body": "Planifica según existencias confirmadas y señala faltantes. Google Calendar/Notion opcionales guardan planes revisados. No reserva ni compra.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 477,
+                "y": 695.5,
+                "rx": 51,
+                "ry": 64.5
+              },
+              {
+                "x": 770,
+                "y": 696,
+                "rx": 55,
+                "ry": 70
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/zest.webp",
+          "alt": "Zest · Reposición cuidadosa",
+          "title": "Zest · Reposición cuidadosa",
+          "body": "Lista artículos faltantes con Gmail/Google Sheets opcionales. Una persona aprueba artículos, vendedor y precio antes de pedir. No completa compras automáticamente.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 475.5,
+                "y": 678.5,
+                "rx": 59.5,
+                "ry": 80.5
+              },
+              {
+                "x": 771,
+                "y": 680.5,
+                "rx": 59,
+                "ry": 79.5
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/berry.webp",
+          "alt": "Berry · Recetas",
+          "title": "Berry · Recetas",
+          "body": "Tras la revisión, propone ingredientes o un guion gráfico/vídeo de cocina. Notion puede guardar recetas. Comprueba alérgenos; el contenido no garantiza la seguridad alimentaria.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 480.5,
+                "y": 666.5,
+                "rx": 65.5,
+                "ry": 88.5
+              },
+              {
+                "x": 771,
+                "y": 666.5,
+                "rx": 66,
+                "ry": 88.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Proceso del equipo",
+      "heading": "Pruebas, propuesta y tu decisión.",
+      "agentsLabel": "Los especialistas",
+      "applicationsLabel": "Conectores opcionales",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "title": "Confirma las pruebas.",
+          "body": "Confirma despensa y preferencias. Mantén las dudas. Las herramientas privadas de salud son opcionales y requieren consentimiento.",
+          "icon": "search",
+          "agents": [
+            {
+              "name": "Pip",
+              "image": "/assets/studio-agents/produce/pip.webp",
+              "task": "Confirma las cantidades en fotos de la despensa con Google Sheets o Notion opcionales. Señala dudas; no inventes existencias.",
+              "apps": [
+                {
+                  "name": "Google Sheets",
+                  "image": "/assets/domain-integrations/google-sheets.svg"
+                },
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            },
+            {
+              "name": "Peach",
+              "image": "/assets/studio-agents/produce/peach.webp",
+              "task": "Conserva preferencias confirmadas. Apple Health/Health Connect opcionales requieren consentimiento. Las estimaciones nutricionales no son consejo médico.",
+              "apps": [
+                {
+                  "name": "Apple Health",
+                  "image": "/assets/connector-apps/apple-health.png"
+                },
+                {
+                  "name": "Health Connect",
+                  "image": "/assets/connector-apps/health-connect.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prepara la propuesta.",
+          "body": "Planifica comidas o ingredientes según existencias confirmadas. Aprueba el guion gráfico antes de crear el vídeo.",
+          "icon": "chat",
+          "agents": [
+            {
+              "name": "Plum",
+              "image": "/assets/studio-agents/produce/plum.webp",
+              "task": "Planifica según existencias confirmadas y señala faltantes. Google Calendar/Notion opcionales guardan planes revisados. No reserva ni compra.",
+              "apps": [
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                },
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            },
+            {
+              "name": "Berry",
+              "image": "/assets/studio-agents/produce/berry.webp",
+              "task": "Tras la revisión, propone ingredientes o un guion gráfico/vídeo de cocina. Notion puede guardar recetas. Comprueba alérgenos; el contenido no garantiza la seguridad alimentaria.",
+              "apps": [
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aprueba el traspaso.",
+          "body": "Revisa los artículos faltantes, el comercio y el total antes de pedir. Crear una lista no compra alimentos.",
+          "icon": "shield-check",
+          "agents": [
+            {
+              "name": "Zest",
+              "image": "/assets/studio-agents/produce/zest.webp",
+              "task": "Lista artículos faltantes con Gmail/Google Sheets opcionales. Una persona aprueba artículos, vendedor y precio antes de pedir. No completa compras automáticamente.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Google Sheets",
+                  "image": "/assets/domain-integrations/google-sheets.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -6504,6 +6951,628 @@
     {
       "path": [
         "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "87021633cd4cd63d8ae943b17cff774a66e9d811b78addab1ebf7f30e6d34ec3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "9f7a85f99c6f9d267c82858987809df05d184fbaa0ae98a89c645ec9f16b56c0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "ededee54e695af80ac12e536998142d9bbedeff0dcc3289b180602951e3feee2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "ccb58b14e1cde75c56db3a861d6dde63e992e55fa4c4b2d4288b3edd1c7c7963"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "1d05711ea517be0b6a1d4da62101f47cddd781db4f3c6b6531040594ab88f34f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "271fe8057c6595a9955192e7a5248543f1a28a93806eeb397f4aa788d0050b80"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "8169ee8028892545e0246e2cae9aa6ae1735a1eeb323cd2b94562f170f52d5fe"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "0b6ab567b718b831c38cc3efbdfd7aeb214feefd0f69f22f70e81c0882319e00"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "68247cf41c02d1e8a38e1149de47a09cceb187dcd286efdbc3202438531d439c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "68247cf41c02d1e8a38e1149de47a09cceb187dcd286efdbc3202438531d439c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "3eff9ea6eff9ea571a3bfb7867dd282b334a26e88d9f7f0a8ca3003539c19c8b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "0b8fb2d33432abc605c51f7d2e7ab505f27926478da1d3837743c67f6fd050c5"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "0b8fb2d33432abc605c51f7d2e7ab505f27926478da1d3837743c67f6fd050c5"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "cf3ba02aca5a3183cd9b2862246bac10b85926b6173e360e8734744ea6dd54ce"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "b241c20c73b274fd229b16f919d27f1da89a9f7ab33a4c09304179fcad214acb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "b241c20c73b274fd229b16f919d27f1da89a9f7ab33a4c09304179fcad214acb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "f49cbe1704f2ae022ea3317134d451da338d7284de278520d1b9b6708aa2e76c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "0961ec6900da38fb805e1628e900c80dba5331c05dd7c8779599f894183f8d89"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "0961ec6900da38fb805e1628e900c80dba5331c05dd7c8779599f894183f8d89"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "4666b9df20312fa0e785871a69bd95447dca20a26d56aa434ea37c90f1468c8f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "b4413350bf5b786eddc2ebc8514e90c5fae32f82f6e61213b8eabd21b0a2e82c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "b58c2c404b37b8fe6c7557f33bb03ff3a46dd757a109f327a02c7c0b08c14329"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "1c96910684d81134ba577379520d4686a51b7006d7e7c5cbb0fd5743da3170ec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "19a7131575b2a8f1572f581f4b9f9cdb9e46eb24cd1cc77a686ecce217d3686c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "6cecce6982f5d59f5615d48689437abbda02f0564f03514866150c02c7619555"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "cf648810607d3a3ee6e77b60df9de15b0813185ab6d8f9411ef47e5ae9dd0f19"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "3eff9ea6eff9ea571a3bfb7867dd282b334a26e88d9f7f0a8ca3003539c19c8b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "3fc6a74233d8702294fd1b9185924d85943cb3107cc84b389c2d8bf31512cad4"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "d7922173a2b3457ebeecd14cd8000887500a054484ded3611a3a036c16094279"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "c11092bc0861591e9ce5d9a97e83d4fae3c6954a318977865fa85f5b3eeafda8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1d086001c6e5975be0172586a6cfe53a03781ff43a15881ebd5e68a863402e27"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "4666b9df20312fa0e785871a69bd95447dca20a26d56aa434ea37c90f1468c8f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d4347223667fdf00232c099b6282a64a438cad67405263c4d50abefe12eed3e2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "a366f6ef715499e3c0371239983da790008edbd3205b66b19041e23c4fc9af6c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "411151565d02fa1721948c7c855159ad501b2cf02e4f610ce393b52e7191469e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "5895ec184dc6fea42b0bf1835d2e517fdecea2c5a781f2bec04d6f22eb9fc5e0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "ef2a28f03f6eafb0fe030794be2c6714d743f2b28e13b40d022393a0debfaa9f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "f49cbe1704f2ae022ea3317134d451da338d7284de278520d1b9b6708aa2e76c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "4117cc4b81697ca665b0e069874aeb1193587f77a85099cbf83d955f0358e60e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "34024af6f1d542a008617aebfe8a77250d09b06ebc51e0f1ef6e5b80e5de1c9f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "eed250a8a24dc01eb10588827158aa99c02eb25b0c46f24a211f14f510ba23a6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "cf3ba02aca5a3183cd9b2862246bac10b85926b6173e360e8734744ea6dd54ce"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "3fc6a74233d8702294fd1b9185924d85943cb3107cc84b389c2d8bf31512cad4"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "d7922173a2b3457ebeecd14cd8000887500a054484ded3611a3a036c16094279"
+    },
+    {
+      "path": [
+        "landingPage",
+        "groceryTwin",
+        "retailCrew",
+        "ctaLabel"
+      ],
+      "sourceHash": "127ed21d1a33e0920d91ad888a0f21aa745a898910c64cacadefcc6fdedcac9d"
+    },
+    {
+      "path": [
+        "landingPage",
         "roiCalculator",
         "kicker"
       ],
@@ -7943,7 +9012,573 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "2cbde2fe313077927aa0dcf79e58ea5e024bcc12036babe7a513b20d511fde81"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "cfbb0fa4cf8e8b9e857c9d6d0aa097b76431c5ace77469ea60131e5fdd623ccf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "7609eb8228cd6bb8cc780eee5c1387735fc8c321d27e6e0dec4199918b05e7dc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "44177ed6fca470895eba7b7417219355969fae3cd63b184b0d946ed58a4a070b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "47d982ae2d097678acfb3b70f1873abebd2297d18b1661184f1e23ea6f7feb93"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "40a9c519504f03a67624a1320d7c241efae6774a319de067d6584cf2b3b8d670"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "c4ded4c983a7d27ba607fdf2dc13d04f33f38f6bb95576c126a84658745b79b7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "fda0470688884187e16a6f4c4b5eaf65dd6749eb1cd7b6c110252b05d9d8fc4f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "fe301bd451d13c4b798f46745ef3ad55a2ba6d53a23aecbd465c7d4abba25db1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "c61b34f608a7d544c90b2dde71aedfd9c22b2b1e2a9c6059f723212b836ff350"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "c61b34f608a7d544c90b2dde71aedfd9c22b2b1e2a9c6059f723212b836ff350"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "71f900419cfbc3cd2d31b57141d8c83e4d51375f554ccacd0334029ce3a8b6a2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "75f1ddf3178e631ffae8f2a7cadfeae43e4d1b6a36562d95dba9ebde6cb92805"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "75f1ddf3178e631ffae8f2a7cadfeae43e4d1b6a36562d95dba9ebde6cb92805"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "95bc751604b02a0ce41d263f671376bba4ed53bcca7ba4e43a3d5fd31c0c6b32"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "55598654a3fcc5168d8e88bfcff4b56fef1c393efc8cb726a24b99c739058903"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "55598654a3fcc5168d8e88bfcff4b56fef1c393efc8cb726a24b99c739058903"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "48f244c23b4efcd9e799026f840cd116c956d3b05146d440da496584745848bc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "08f6aee69e6f269ed33892780cf9f3aea5c1009564be37a237d32b3f208a218e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "08f6aee69e6f269ed33892780cf9f3aea5c1009564be37a237d32b3f208a218e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "33d62f2423c7f4e6cb19250f8466a2b81eed3869127d040321ef2dab6fc696bb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "e8e8e86b8e88bc35bbcaa9821db0a45ff4f161014e6aaf3c449131e6ff8627fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "e8e8e86b8e88bc35bbcaa9821db0a45ff4f161014e6aaf3c449131e6ff8627fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "2c98c2a47ae9c6589273db1bf385a6de1b27131aaa2296c4943c6759a2cb8d6a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "b4413350bf5b786eddc2ebc8514e90c5fae32f82f6e61213b8eabd21b0a2e82c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "b58c2c404b37b8fe6c7557f33bb03ff3a46dd757a109f327a02c7c0b08c14329"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "1c96910684d81134ba577379520d4686a51b7006d7e7c5cbb0fd5743da3170ec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "19a7131575b2a8f1572f581f4b9f9cdb9e46eb24cd1cc77a686ecce217d3686c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "85271652caef12b76d368e8ac8600d9499361e5158c575501110df9eeef7239c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "cf648810607d3a3ee6e77b60df9de15b0813185ab6d8f9411ef47e5ae9dd0f19"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "71f900419cfbc3cd2d31b57141d8c83e4d51375f554ccacd0334029ce3a8b6a2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "2b1f3f0b7afa26e4a824521353a48880a0dbb7c6f7a371056fbde0c6ee03f407"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "95bc751604b02a0ce41d263f671376bba4ed53bcca7ba4e43a3d5fd31c0c6b32"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "a2ea37de4fe8b6c870d2045ea28fe3426a13e689ac123d379010e57da0f83cca"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "83ec67ff390e91b8cd20d771e47d6e15685b0bf20147ca022997aca7633ec2de"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "411151565d02fa1721948c7c855159ad501b2cf02e4f610ce393b52e7191469e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "8018b2ef1015922ad0c164dc59bd26aa60d4a2375b2bc04d4525a69afafe1d52"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "c8b2fae9f5dc3c52c4e223323f26f5c5e5726210c2da7f7cd3370bce461836a1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "48f244c23b4efcd9e799026f840cd116c956d3b05146d440da496584745848bc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "b074310e911fb15960b2f2596400df34e3a5724811e6d316f1aeb110cf5aac1c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "ef2a28f03f6eafb0fe030794be2c6714d743f2b28e13b40d022393a0debfaa9f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "2c98c2a47ae9c6589273db1bf385a6de1b27131aaa2296c4943c6759a2cb8d6a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "4117cc4b81697ca665b0e069874aeb1193587f77a85099cbf83d955f0358e60e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "d020fa4fbcabede97e986a56ee39d692f6f689d5d1084be54a3c1d2584aa9c4f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "eed250a8a24dc01eb10588827158aa99c02eb25b0c46f24a211f14f510ba23a6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "33d62f2423c7f4e6cb19250f8466a2b81eed3869127d040321ef2dab6fc696bb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
     }
   ],
-  "generatedAt": "2026-09-01T19:15:50.031Z"
+  "generatedAt": "2026-12-11T12:23:35.197Z"
 }

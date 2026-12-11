@@ -928,6 +928,217 @@
           "stage.captureMode.invoice": "invoice",
           "stage.captureMode.list": "list"
         }
+      },
+      "retailCrew": {
+        "platform": {
+          "kicker": "The store crew",
+          "heading": "Small specialists. Clearer stock decisions.",
+          "body": "Four produce specialists support stock, product media and vendor handoffs. Store tools stay separate from household data. Staff approve changes and orders.",
+          "narrative": [
+            "A store starts with",
+            " checking stock,",
+            " preparing a vendor draft,",
+            " reviewing product media, and",
+            " understanding the signals. Your approver decides."
+          ],
+          "items": [
+            {
+              "image": "/assets/studio-agents/produce/pip.webp",
+              "alt": "Pip · Stock evidence",
+              "title": "Pip · Stock evidence",
+              "body": "Compare counts with optional Zoho Inventory, Odoo or Square records. Staff check uncertain quantities before any stock change. A photo is evidence, not a verified count.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 457,
+                    "y": 721.5,
+                    "rx": 63,
+                    "ry": 80.5
+                  },
+                  {
+                    "x": 782,
+                    "y": 721.5,
+                    "rx": 62,
+                    "ry": 80.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/zest.webp",
+              "alt": "Zest · Vendor handoff",
+              "title": "Zest · Vendor handoff",
+              "body": "Prepare a vendor-order draft with optional Gmail, Zoho Inventory or Odoo. A named person approves its items, vendor and price before sending or ordering.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 475.5,
+                    "y": 678.5,
+                    "rx": 59.5,
+                    "ry": 80.5
+                  },
+                  {
+                    "x": 771,
+                    "y": 680.5,
+                    "rx": 59,
+                    "ry": 79.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/berry.webp",
+              "alt": "Berry · Product studio",
+              "title": "Berry · Product studio",
+              "body": "Prepare store product media from approved Shopify facts if connected. A person checks the brief, images and claims before any publication. No automatic advertising launch.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 480.5,
+                    "y": 666.5,
+                    "rx": 65.5,
+                    "ry": 88.5
+                  },
+                  {
+                    "x": 771,
+                    "y": 666.5,
+                    "rx": 66,
+                    "ry": 88.5
+                  }
+                ]
+              }
+            },
+            {
+              "image": "/assets/studio-agents/produce/bean.webp",
+              "alt": "Bean · Stock signals",
+              "title": "Bean · Stock signals",
+              "body": "Review optional Power BI, RELEX or Shopify signals alongside physical counts. Show assumptions and unknowns. Forecasts never guarantee availability or supplier prices.",
+              "mascotEyes": {
+                "width": 1254,
+                "height": 1254,
+                "eyes": [
+                  {
+                    "x": 486,
+                    "y": 709,
+                    "rx": 48,
+                    "ry": 66
+                  },
+                  {
+                    "x": 765.5,
+                    "y": 709.5,
+                    "rx": 48.5,
+                    "ry": 65.5
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "howItWorks": {
+          "kicker": "How the crew works",
+          "heading": "Evidence, a proposal, then your decision.",
+          "agentsLabel": "The specialists",
+          "applicationsLabel": "Optional connector tools",
+          "teamPlacement": "steps",
+          "steps": [
+            {
+              "title": "Confirm the evidence.",
+              "body": "Staff reconcile photos, counts and chosen store records. Signal assumptions remain visible; no stock change happens without review.",
+              "icon": "search",
+              "agents": [
+                {
+                  "name": "Pip",
+                  "image": "/assets/studio-agents/produce/pip.webp",
+                  "task": "Compare counts with optional Zoho Inventory, Odoo or Square records. Staff check uncertain quantities before any stock change. A photo is evidence, not a verified count.",
+                  "apps": [
+                    {
+                      "name": "Zoho Inventory",
+                      "image": "/assets/connector-apps/zoho_inventory.svg"
+                    },
+                    {
+                      "name": "Odoo",
+                      "image": "/assets/connector-apps/odoo.svg"
+                    },
+                    {
+                      "name": "Square",
+                      "image": "/assets/domain-integrations/square.svg"
+                    }
+                  ]
+                },
+                {
+                  "name": "Bean",
+                  "image": "/assets/studio-agents/produce/bean.webp",
+                  "task": "Review optional Power BI, RELEX or Shopify signals alongside physical counts. Show assumptions and unknowns. Forecasts never guarantee availability or supplier prices.",
+                  "apps": [
+                    {
+                      "name": "Power BI",
+                      "image": "/assets/connector-apps/microsoft_power_bi.svg"
+                    },
+                    {
+                      "name": "RELEX",
+                      "image": "/assets/connector-apps/relex-solutions.png"
+                    },
+                    {
+                      "name": "Shopify",
+                      "image": "/assets/domain-integrations/shopify.svg"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prepare the proposal.",
+              "body": "Review the product brief and any proposed media. Approved product data is not permission to publish an ad.",
+              "icon": "chat",
+              "agents": [
+                {
+                  "name": "Berry",
+                  "image": "/assets/studio-agents/produce/berry.webp",
+                  "task": "Prepare store product media from approved Shopify facts if connected. A person checks the brief, images and claims before any publication. No automatic advertising launch.",
+                  "apps": [
+                    {
+                      "name": "Shopify",
+                      "image": "/assets/domain-integrations/shopify.svg"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Approve the handoff.",
+              "body": "A named person approves the exact vendor, items and price before any order or message is sent.",
+              "icon": "shield-check",
+              "agents": [
+                {
+                  "name": "Zest",
+                  "image": "/assets/studio-agents/produce/zest.webp",
+                  "task": "Prepare a vendor-order draft with optional Gmail, Zoho Inventory or Odoo. A named person approves its items, vendor and price before sending or ordering.",
+                  "apps": [
+                    {
+                      "name": "Gmail",
+                      "image": "/assets/domain-integrations/gmail.svg"
+                    },
+                    {
+                      "name": "Zoho Inventory",
+                      "image": "/assets/connector-apps/zoho_inventory.svg"
+                    },
+                    {
+                      "name": "Odoo",
+                      "image": "/assets/connector-apps/odoo.svg"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "ctaLabel": "Review the store pilot"
       }
     },
     "roiCalculator": {
@@ -1227,6 +1438,242 @@
         ]
       }
     },
+    "platform": {
+      "kicker": "The kitchen crew",
+      "heading": "Small helpers. A better-stocked week.",
+      "body": "Five produce specialists help you remember, plan and prepare. Tools are optional and need your account; a badge grants no access or permission to buy.",
+      "narrative": [
+        "A household starts with",
+        " remembering the pantry,",
+        " understanding its goals,",
+        " planning the week,",
+        " reviewing a restock, and",
+        " making a recipe yours. You decide the next step."
+      ],
+      "items": [
+        {
+          "image": "/assets/studio-agents/produce/pip.webp",
+          "alt": "Pip · Pantry memory",
+          "title": "Pip · Pantry memory",
+          "body": "Read pantry photos and review quantities. Google Sheets or Notion can hold a confirmed list if connected. Mark uncertain items; never invent stock.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 457,
+                "y": 721.5,
+                "rx": 63,
+                "ry": 80.5
+              },
+              {
+                "x": 782,
+                "y": 721.5,
+                "rx": 62,
+                "ry": 80.5
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/peach.webp",
+          "alt": "Peach · Household goals",
+          "title": "Peach · Household goals",
+          "body": "Keep the household’s confirmed preferences. Apple Health or Health Connect is optional and needs consent. Nutrition estimates are not medical advice.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 468.5,
+                "y": 657,
+                "rx": 57.5,
+                "ry": 76
+              },
+              {
+                "x": 778.5,
+                "y": 655,
+                "rx": 57.5,
+                "ry": 76
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/plum.webp",
+          "alt": "Plum · Week planning",
+          "title": "Plum · Week planning",
+          "body": "Plan from confirmed ingredients and show the gaps. Google Calendar or Notion can hold the reviewed plan. A suggested meal is not a reservation or purchase.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 477,
+                "y": 695.5,
+                "rx": 51,
+                "ry": 64.5
+              },
+              {
+                "x": 770,
+                "y": 696,
+                "rx": 55,
+                "ry": 70
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/zest.webp",
+          "alt": "Zest · Thoughtful restock",
+          "title": "Zest · Thoughtful restock",
+          "body": "Propose what is missing, with optional Gmail or Google Sheets records. A person reviews items, merchant and price before any order. No automatic checkout.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 475.5,
+                "y": 678.5,
+                "rx": 59.5,
+                "ry": 80.5
+              },
+              {
+                "x": 771,
+                "y": 680.5,
+                "rx": 59,
+                "ry": 79.5
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/produce/berry.webp",
+          "alt": "Berry · Recipe studio",
+          "title": "Berry · Recipe studio",
+          "body": "Prepare an ingredient proposal, cooking storyboard or video after review. Notion can keep the recipe. Check allergens yourself; generated media proves no food-safety claim.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 480.5,
+                "y": 666.5,
+                "rx": 65.5,
+                "ry": 88.5
+              },
+              {
+                "x": 771,
+                "y": 666.5,
+                "rx": 66,
+                "ry": 88.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "How the crew works",
+      "heading": "Evidence, a proposal, then your decision.",
+      "agentsLabel": "The specialists",
+      "applicationsLabel": "Optional connector tools",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "title": "Confirm the evidence.",
+          "body": "Review the pantry and household preferences. Keep unknowns visible; private health connections are optional and require consent.",
+          "icon": "search",
+          "agents": [
+            {
+              "name": "Pip",
+              "image": "/assets/studio-agents/produce/pip.webp",
+              "task": "Read pantry photos and review quantities. Google Sheets or Notion can hold a confirmed list if connected. Mark uncertain items; never invent stock.",
+              "apps": [
+                {
+                  "name": "Google Sheets",
+                  "image": "/assets/domain-integrations/google-sheets.svg"
+                },
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            },
+            {
+              "name": "Peach",
+              "image": "/assets/studio-agents/produce/peach.webp",
+              "task": "Keep the household’s confirmed preferences. Apple Health or Health Connect is optional and needs consent. Nutrition estimates are not medical advice.",
+              "apps": [
+                {
+                  "name": "Apple Health",
+                  "image": "/assets/connector-apps/apple-health.png"
+                },
+                {
+                  "name": "Health Connect",
+                  "image": "/assets/connector-apps/health-connect.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prepare the proposal.",
+          "body": "Make a meal plan or ingredient proposal from confirmed stock. Review a cooking storyboard before generating its video.",
+          "icon": "chat",
+          "agents": [
+            {
+              "name": "Plum",
+              "image": "/assets/studio-agents/produce/plum.webp",
+              "task": "Plan from confirmed ingredients and show the gaps. Google Calendar or Notion can hold the reviewed plan. A suggested meal is not a reservation or purchase.",
+              "apps": [
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                },
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            },
+            {
+              "name": "Berry",
+              "image": "/assets/studio-agents/produce/berry.webp",
+              "task": "Prepare an ingredient proposal, cooking storyboard or video after review. Notion can keep the recipe. Check allergens yourself; generated media proves no food-safety claim.",
+              "apps": [
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Approve the handoff.",
+          "body": "Review the missing items, merchant and total before ordering. Creating a list does not buy groceries.",
+          "icon": "shield-check",
+          "agents": [
+            {
+              "name": "Zest",
+              "image": "/assets/studio-agents/produce/zest.webp",
+              "task": "Propose what is missing, with optional Gmail or Google Sheets records. A person reviews items, merchant and price before any order. No automatic checkout.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Google Sheets",
+                  "image": "/assets/domain-integrations/google-sheets.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "localization": {
       "translation": {
         "enabled": true,
@@ -1235,300 +1682,300 @@
         "autoDetectCountryLanguage": true,
         "generatedTranslations": [
           {
-            "language": "ar",
+            "language": "es",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.ar.json",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.es.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "bg",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.bg.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "ca",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.ca.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "cs",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.cs.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "da",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.da.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "de",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.de.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "el",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.el.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "es",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.es.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "et",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.et.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "fa",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.fa.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "fi",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.fi.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "fr",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.fr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "he",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.he.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "hr",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.hr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "hu",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.hu.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "id",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.id.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "it",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.it.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "ja",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.ja.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
-            "language": "ko",
+            "language": "fr",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.ko.json",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.fr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "lt",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.lt.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "lv",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.lv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "nb",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.nb.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "nl",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.nl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-18T10:17:44.290Z"
-          },
-          {
-            "language": "no",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.no.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "pl",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.pl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "pt",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.pt.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "ro",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.ro.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "ru",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.ru.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
-            "language": "sk",
+            "language": "it",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.sk.json",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
-            "language": "sl",
+            "language": "nl",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.sl.json",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.nl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
-            "language": "sr",
+            "language": "pl",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.sr.json",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "sv",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.sv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "th",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.th.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "tr",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.tr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "uk",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.uk.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
-          },
-          {
-            "language": "vi",
-            "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
-            "assetPath": "assets/landing-page.vi.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           },
           {
             "language": "zh",
             "regionKey": null,
-            "sourceRevision": "e109add0e4fe301964f8a19341549a6101f0e29e2c6783073414963417b1e42b",
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
             "assetPath": "assets/landing-page.zh.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-09-01T19:15:50.031Z"
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "fa",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.fa.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "vi",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.vi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "cs",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.cs.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "id",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.id.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "ko",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.ko.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "uk",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.uk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "hu",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.hu.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "ar",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.ar.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "sv",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.sv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "ro",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.ro.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "el",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.el.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "da",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.da.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "fi",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.fi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "he",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.he.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "sk",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.sk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "th",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.th.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "bg",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.bg.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "hr",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.hr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "nb",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.nb.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "lt",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.lt.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "sr",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.sr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "sl",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.sl.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "ca",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.ca.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "et",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.et.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "no",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.no.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
+          },
+          {
+            "language": "lv",
+            "regionKey": null,
+            "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+            "assetPath": "assets/landing-page.lv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T12:23:35.197Z"
           }
         ]
       },
