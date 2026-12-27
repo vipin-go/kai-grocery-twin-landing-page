@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "lt",
   "regionKey": null,
-  "sourceRevision": "ec0e5c823315deade205be3ea94c6ea9e4aa0a882655b19fce3d4cfaf5504ecc",
+  "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
   "landingPage": {
     "design": {
       "variant": "grocery-twin",
@@ -413,7 +413,7 @@
       },
       "homeRoiCalculator": {
         "methodologyVersion": 2,
-        "enabled": true,
+        "enabled": false,
         "kicker": "Poveikis namuose",
         "heading": "Kainos ir ROI",
         "subheading": "Pasirinkite planą. Peržiūrėkite prognozę.",
@@ -1139,7 +1139,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Poveikis mažmeninėje prekyboje",
       "heading": "Kainos ir ROI",
       "subheading": "Pasirinkite planą. Peržiūrėkite prognozę.",

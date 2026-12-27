@@ -54,6 +54,7 @@ const withoutLocalization = (page) => {
   const copy = JSON.parse(JSON.stringify(page));
   delete copy.localization;
   delete copy.capabilityPreview;
+  delete copy.app;
   return copy;
 };
 const selectEmbedCopy = (chatConfigPath) => {
