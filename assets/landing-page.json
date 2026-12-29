@@ -3,6 +3,29 @@
   "resourceKey": "landing_page.kai",
   "runtimeDataPolicy": "definitions_only",
   "landingPage": {
+    "studioGoal": {
+      "teamId": "kai-kitchen",
+      "playbookKey": "kai-restock-goal",
+      "title": "Plan my restock",
+      "introduction": "What do you have, and what do you need? Share a list or a photo. We’ll check it together before I suggest what to buy.",
+      "placeholder": "I have 2 eggs and rice. I need 6 eggs for dinner…",
+      "capture": {
+        "teamId": "kai-stock-intake",
+        "playbookKey": "kai-photo-count",
+        "entries": [
+          "kai-household-start",
+          "kai-household-home",
+          "kai-retail-start",
+          "kai-retail-home",
+          "kai-retail-stock"
+        ],
+        "scanAction": "run-restock",
+        "coach": {
+          "teamId": "kai-setup-coach",
+          "playbookKey": "kai-guide-inventory"
+        }
+      }
+    },
     "capabilityPreview": {
       "enabled": true,
       "commandId": "restock",
@@ -1684,298 +1707,298 @@
           {
             "language": "es",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.es.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "de",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.de.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ja",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ja.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "fr",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.fr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "pt",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.pt.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ru",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ru.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "it",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "nl",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.nl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "pl",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "tr",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.tr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "zh",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.zh.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "fa",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.fa.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "vi",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.vi.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "cs",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.cs.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "id",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.id.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ko",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ko.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "uk",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.uk.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "hu",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.hu.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ar",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ar.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "sv",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.sv.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ro",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ro.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "el",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.el.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "da",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.da.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "fi",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.fi.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "he",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.he.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "sk",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.sk.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "th",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.th.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "bg",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.bg.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "hr",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.hr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "nb",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.nb.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "lt",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.lt.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "sr",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.sr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "sl",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.sl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "ca",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.ca.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "et",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.et.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "no",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.no.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           },
           {
             "language": "lv",
             "regionKey": null,
-            "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+            "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
             "assetPath": "assets/landing-page.lv.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-12-11T12:23:35.197Z"
+            "generatedAt": "2026-12-29T22:53:07.119Z"
           }
         ]
       },
@@ -2185,6 +2208,15 @@
         {
           "id": "home",
           "label": "Home",
+          "app": "7fab0c51f72cbdafad20200553cc3bb2e3455ebf601cd595342b0f198e8d220e"
+        },
+        {
+          "id": "retail",
+          "label": "Retail",
+          "link": {
+            "param": "edition",
+            "value": "retail"
+          },
           "app": "7fab0c51f72cbdafad20200553cc3bb2e3455ebf601cd595342b0f198e8d220e"
         }
       ]

@@ -2,8 +2,31 @@
   "schemaVersion": 2,
   "language": "fr",
   "regionKey": null,
-  "sourceRevision": "4a6922a2e2912562c70e666a468a7f52cd9de38be56648256f589ebb2fca589c",
+  "sourceRevision": "c7b9d2b4ae7a383bd105215e09148f79655739a91dc5406c629ba2b7251492b3",
   "landingPage": {
+    "studioGoal": {
+      "teamId": "kai-kitchen",
+      "playbookKey": "kai-restock-goal",
+      "title": "Préparer mes courses",
+      "introduction": "Qu’as-tu déjà et que te manque-t-il ? Partage une liste ou une photo. On vérifiera ensemble avant que je te propose quoi acheter.",
+      "placeholder": "J’ai 2 œufs et du riz. Il me faut 6 œufs pour le dîner…",
+      "capture": {
+        "teamId": "kai-stock-intake",
+        "playbookKey": "kai-photo-count",
+        "entries": [
+          "kai-household-start",
+          "kai-household-home",
+          "kai-retail-start",
+          "kai-retail-home",
+          "kai-retail-stock"
+        ],
+        "scanAction": "run-restock",
+        "coach": {
+          "teamId": "kai-setup-coach",
+          "playbookKey": "kai-guide-inventory"
+        }
+      }
+    },
     "design": {
       "variant": "grocery-twin",
       "defaultThemeMode": "light",
@@ -1672,6 +1695,143 @@
     }
   },
   "translationIndex": [
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "teamId"
+      ],
+      "sourceHash": "c9cad346b6aed01d8541a90514df3783907d55b605daff27ea616d390d7a8206"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "playbookKey"
+      ],
+      "sourceHash": "b5b540c9d407eab6732aff2f34b691fbd6ab2e1514a81bcd6d49131c6f86b258"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "title"
+      ],
+      "sourceHash": "915f427587b80d65d42b3841c48a7f22ffbc97413b0f3b820f2231393c9f7c3e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "introduction"
+      ],
+      "sourceHash": "5c4d1c2ced255b119af0770b8ddeee35f65794a6bc748a5cb611e6cefe56bfbe"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "placeholder"
+      ],
+      "sourceHash": "0584999d8ce8cef1d1534b993db3937763159e71254b18c08927b84bf6c04ec0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "teamId"
+      ],
+      "sourceHash": "263014be274ca02f2096ba4320b66c33f86b70555b5c53f58245f6d2eec67976"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "playbookKey"
+      ],
+      "sourceHash": "b964d077a393e904b840cea659a0b16af7e9218c2d284cda914e05539cc2d0f0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "entries",
+        0
+      ],
+      "sourceHash": "0ea3ec22f7960f521faac46e1933a4f2a90ee444058203de8d16b051f16146c4"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "entries",
+        1
+      ],
+      "sourceHash": "2c84b4f93b158fca0d8aaa2e1d90a4051e9e640c831084c3538e92c8bdd03a30"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "entries",
+        2
+      ],
+      "sourceHash": "ed3ac636752d83043682198e0f5c3a00c62612ed6caaeed307879502e0644dd2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "entries",
+        3
+      ],
+      "sourceHash": "80350c7deb5b5fa892456e38d2dca6c29c9db4673480495c9e3cb0c0ea11a6d9"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "entries",
+        4
+      ],
+      "sourceHash": "3fec4f5fb14ae050b7708ab597328f10a9043c03b286737add35e77d6dcbbf5b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "scanAction"
+      ],
+      "sourceHash": "a7a4c4bfa19777c632ceea8a6585f8f5c6a45bddf1aa7bbee89a059a59373908"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "coach",
+        "teamId"
+      ],
+      "sourceHash": "f49e49b552e2987334ee06ece3a70141733d5adb347dd0ec8c8972b869cff947"
+    },
+    {
+      "path": [
+        "landingPage",
+        "studioGoal",
+        "capture",
+        "coach",
+        "playbookKey"
+      ],
+      "sourceHash": "e557bc4f76c3dac698977a05d94551f1199431d4dcd159c5f7507ef387ea43bc"
+    },
     {
       "path": [
         "landingPage",
@@ -9580,5 +9740,5 @@
       "sourceHash": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
     }
   ],
-  "generatedAt": "2026-12-11T12:23:35.197Z"
+  "generatedAt": "2026-12-29T22:53:07.119Z"
 }
